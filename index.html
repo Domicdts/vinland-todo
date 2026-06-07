@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinland To-Do: Путь Воина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ПУТЬ ИСТИННОГО ВОИНА</h1>
+        <div class="game-container" id="game-zone">
+            <div class="character-section">
+                <div class="character" id="char-box">
+                    <img src="/images/tors-alive2.png" id="char-img" alt="Tors">
+                </div>
+                <div class="speech-bubble">
+                    <p id="char-speech">У истинного воина нет врагов, Торфин. Твой главный враг - это твоя лень. Начни работу!</p>
+                </div>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="stats">Прогресс Торфинна: <span id="progress-text">0%</span></div>
+        </div>
+        <div class="input-box">
+            <input type="text" id="todo-input" placeholder="Что нужно сделать?">
+            <input type="number" id ="todo-time" placeholder="Мин." style="max-width: 80px;">
+            <button id="add-btn">Добавить</button>
+        </div>
+        <ul id="todo-list"></ul>
+
+        <div class="shop-container">
+            <h2>Лавка Торговца (Кошелек: <span id ="gold-count">0</span>🪙)</h2>
+            <div class="shop-items">
+                <div class="shop-item">
+                    <span>День отдыха</span>
+                    <button class="but-btn" onclick="buyReward(500, 'День отдыха')"500 🪙></button>
+                </div>
+            </div>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
